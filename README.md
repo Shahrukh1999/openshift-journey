@@ -1,2 +1,5 @@
 # openshift-journey
 My OpenShift journey
+1) Deployed a Python Flask app on OpenShift Developer Sandbox using Import from Git. 
+2) It worked: Hello World live on a route. 
+3) Confusing: the build waiting time and the new console layout.
